@@ -10,6 +10,31 @@ real APIs, with the operations documentation that lets someone else run them.
 [![Email](https://img.shields.io/badge/Email-olnijb%40gmail.com-informational?style=flat-square)](mailto:olnijb@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-johnchen8-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/johnchen8)
 
+## Experience
+
+### HiPower — ML Engineer (contract)
+*Mar 2026 – Apr 2026 · Taiwan · AIoT computer vision for traffic, access control
+and public-safety deployments*
+
+- **Gathered requirements directly from the customer and designed the system** —
+  replaced a pipeline needing a separately trained YOLO model per scenario with
+  one generalising vision-language deployment, specifying an 18-field structured
+  output schema (visibility, vehicle breakdown, congestion, incident and
+  lane-blockage detection, recommended action) that downstream software could
+  consume without changes.
+- **Diagnosed two deployment-blocking failures under time pressure** — blank
+  analyses traced to images nested inside `messages` rather than at the
+  `/api/generate` root, and degenerate repeating output from parallel small
+  models that `repeat_penalty` could not suppress, resolved by re-sizing to a
+  single larger model after measuring both configurations.
+- **Delivered the full stack and handed it over** — Apache/PHP portal → FastAPI
+  service → Ollama → MySQL audit log, with `systemd` auto-start, an API-key
+  boundary, a health endpoint covering every tier, a spec-compliant REST API for
+  third-party software, and complete operations documentation for another
+  engineer to run it from.
+
+Built as [StreamSight](https://github.com/Ooolaa/StreamSight).
+
 ## Selected work
 
 | Project | What it is |
