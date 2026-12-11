@@ -40,8 +40,9 @@ Built as [StreamSight](https://github.com/Ooolaa/StreamSight).
 | Project | What it is |
 |---|---|
 | [StreamSight](https://github.com/Ooolaa/StreamSight) | Real-time VLM inference platform for IP cameras & IoT — FastAPI + Ollama concurrent pipeline, PHP/MySQL portal, systemd deployment, spec-compliant REST API |
-| [TechPulse](https://github.com/Ooolaa/TechPulse) | Offline-first on-device AI learning platform (iOS) — SwiftUI, SwiftData, Foundation Models; every inference local, 68-concept knowledge graph, 49 tests across 7 suites |
-| [SeedSent](https://github.com/Ooolaa/SeedSent) | Few-shot LLM-guided ABSA via sequential DeBERTa-v3 fine-tuning — pseudo-labelling that removes most of the annotation budget; 10× speedup via batched GPU inference |
+| [TechPulse](https://github.com/Ooolaa/TechPulse) | Offline-first iOS news reader that turns what you read into a map of what you know — SwiftUI, SwiftData, Foundation Models; on-device AI by default, 68-concept knowledge graph, 634 tests |
+| [Rolecall](https://github.com/Ooolaa/rolecall) | Ten coding agents built from nine popular open-source rule sets, working as one team in Claude Code, Codex and Cursor, with a security gate and a 3D viewer of the team at work |
+| [decision-memory-lab](https://github.com/Ooolaa/decision-memory-lab) | Hackathon team project — decision memory benchmarked on the FOMC: an offline RAG vote simulator over 244 meetings and 3,553 passages; per-member dissent F1 from 0.107 to 0.311 |
 | [aspect-sentiment-analysis](https://github.com/Ooolaa/aspect-sentiment-analysis) | DeBERTa-v3 on M-ABSA, evaluated against SemEval-2014, ACL-14 Twitter and hand-annotated reviews |
 | [NCAV_Lasso](https://github.com/Ooolaa/NCAV_Lasso) | M.S. thesis — sparse vs. dense models in explainable AI: NCAV + Lasso interpretability layer on a from-scratch ResNet-50 |
 
